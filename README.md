@@ -56,7 +56,7 @@ Most of my best work is in private repositories, so this page shows the shape of
 ## 💻 Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,go,swift,kotlin,solidity,html,css,bash" /><br>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,go,rust,cpp,swift,kotlin,solidity,html,css,bash" /><br>
   <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,nestjs,fastapi,prisma,mongodb,postgres,mysql,redis" /><br>
   <img src="https://skillicons.dev/icons?i=aws,gcp,firebase,docker,kubernetes,git,github,vercel,cloudflare" /><br>
   <img src="https://skillicons.dev/icons?i=tailwind,figma,graphql,tensorflow,pytorch" />
@@ -79,6 +79,8 @@ Counted from the source files in my own repositories (public and private), not f
 | Swift | 17 | 1 |
 | Solidity | 5 | 1 |
 | Kotlin | 4 | 1 |
+
+**Also:** Rust and C++, with a Rust project being added here soon (not counted in the table above).
 
 **Right now I am working in:** TypeScript (NestJS, Next.js, Prisma, PostgreSQL), Python (AI agents and trading systems), and Docker-based sandboxes for testing.
 
