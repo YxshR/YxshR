@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="48" viewBox="0 0 900 48" fill="none">
+<style>
+text{font-family:'Inter','Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif}
+.m{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+.in{opacity:0;animation:in .7s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+</style>
+<text x="0" y="30" class="m" font-size="13" fill="#8b5cf6">03</text><text x="34" y="31" font-size="20" font-weight="700" fill="#f4f4f5" letter-spacing="-.3">Languages &amp; stack</text><text x="900" y="31" text-anchor="end" class="m" font-size="12" fill="#63636b">counted, not claimed</text><rect x="0" y="44" width="900" height="1" fill="#26262a"/><rect x="0" y="44" width="34" height="1" fill="#8b5cf6"/>
+</svg>
