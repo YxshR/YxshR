@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="204" viewBox="0 0 440 204" fill="none">
+<style>
+text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif}
+.mono{font-family:'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace}
+.run{animation:run 6s linear infinite}@keyframes run{to{stroke-dashoffset:-1280}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b14"/><stop offset="1" stop-color="#110a24"/></linearGradient>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<clipPath id="cc"><rect x="1" y="1" width="438" height="188" rx="14"/></clipPath>
+<rect x="1" y="1" width="438" height="188" rx="14" fill="url(#bg)"/>
+<rect x="1" y="1" width="438" height="188" rx="14" stroke="#ec4899" stroke-opacity=".45" stroke-width="1.5"/>
+<rect x="1" y="1" width="438" height="188" rx="14" stroke="#ec4899" stroke-width="2" stroke-dasharray="80 1200" class="run"/>
+<path d="M22 28h4l3 4h9v11H22z" fill="#ec4899" fill-opacity=".25" stroke="#ec4899" stroke-width="1.3" transform="translate(0 -6)"/>
+<text x="46" y="35" font-size="12" fill="#8b949e" class="mono">YxshR/assignment-project</text>
+<text x="418" y="35" font-size="11" fill="#ec4899" text-anchor="end" class="mono">backend</text>
+<text x="22" y="66" font-size="19" font-weight="700" fill="#e6edf3">Credential Service</text>
+<text x="22" y="92" font-size="13" fill="#8b949e">Microservices that issue and verify</text><text x="22" y="111" font-size="13" fill="#8b949e">credentials end to end.</text><rect x="22" y="146" width="84" height="24" rx="12" fill="#ec4899" fill-opacity=".1" stroke="#ec4899" stroke-opacity=".5"/><text x="31" y="162" font-size="11" fill="#ec4899" class="mono">TypeScript</text><rect x="114.0" y="146" width="104" height="24" rx="12" fill="#ec4899" fill-opacity=".1" stroke="#ec4899" stroke-opacity=".5"/><text x="123.0" y="162" font-size="11" fill="#ec4899" class="mono">Microservices</text><rect x="225.8" y="146" width="38" height="24" rx="12" fill="#ec4899" fill-opacity=".1" stroke="#ec4899" stroke-opacity=".5"/><text x="234.8" y="162" font-size="11" fill="#ec4899" class="mono">SQL</text>
+</svg>

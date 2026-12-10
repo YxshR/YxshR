@@ -1,110 +1,94 @@
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Yash Gupta — Full-Stack Engineer, AI Agent Builder, Web3 Developer, SaaS Architect" />
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/yash-rd"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/Y_ash_R_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://stackoverflow.com/users/31412848/yash-gupta"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+  <a href="mailto:yg27june.yash@gmail.com"><img src="https://img.shields.io/badge/Email-a855f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<br />
+
+<img src="assets/t-about.svg" width="100%" alt="01 About me" />
+
 <table>
   <tr>
-    <td>
-
-# Hi, I'm Yash 👋
-
-**Full-stack and AI engineer who ships constantly.** SaaS platforms, AI agents, trading systems and Web3, built end to end.
-
+    <td width="64%" valign="top">
+      <p>I build products <b>end to end</b>: database schema, APIs, AI agents, web and mobile apps, and the deploy pipeline. Then I ship them, almost every day.</p>
+      <p>
+        🛠️ &nbsp;<b>Building now</b> · multi-tenant SaaS and AI agents, plus my first Rust project<br />
+        🧠 &nbsp;<b>Focus</b> · AI agents, SaaS platforms, trading systems, Web3<br />
+        ⚙️ &nbsp;<b>How I work</b> · monorepos, typed APIs, real tests, Docker, CI<br />
+        💬 &nbsp;<b>Ask me about</b> · NestJS, Next.js, Postgres, LLM apps, wallets and dApps<br />
+        🎧 &nbsp;<b>Off-screen</b> · football, anime and music
+      </p>
+      <p><i>Open to full-stack, AI and agent engineering roles, and product collaborations.</i></p>
     </td>
-    <td>
-      <img src="https://drive.google.com/uc?export=view&id=1QzP9hIFCNwZ2cp9jDV5WZSmZh5JQTiBL" width="300" />
+    <td width="36%" align="center">
+      <img src="https://drive.google.com/uc?export=view&id=1QzP9hIFCNwZ2cp9jDV5WZSmZh5JQTiBL" width="100%" alt="Yash at his desk" />
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://linkedin.com/in/yash-rd"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" /></a>
-  <a href="https://stackoverflow.com/users/31412848/yash-gupta"><img src="https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white" /></a>
-  <a href="https://x.com/Y_ash_R_"><img src="https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white" /></a>
-  <a href="mailto:yg27june.yash@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
-</p>
+<br />
 
----
-
-## ⚡ By the numbers
-
-| | |
-| --- | --- |
-| **105** | repositories I created (39 public, 66 private) |
-| **~975** | commits across them |
-| **312** | commits between 1 Nov and 11 Dec 2026 alone |
-| **18** | production-style systems: multi-tenant SaaS, monorepos, AI agents |
-
-Most of my best work is in private repositories, so this page shows the shape of it rather than the code.
-
-## 🧱 What I build
-
-- **Multi-tenant SaaS and ERP-style platforms**: HR and payroll, school management, accounting for Indian CA firms. Role-based access, audit trails, English and Hindi interfaces.
-- **AI agents and developer tooling**: agent orchestration, reliability and evaluation tooling, an autonomous build-and-test platform, a local-first voice assistant.
-- **Messaging and real-time apps**: WhatsApp business automation and CRM, real-time chat, video rooms.
-- **Trading and markets**: paper-trading systems with scanners, risk rules and multi-agent decision gates for Indian and US markets.
-- **Web3**: multi-chain wallet, real-estate tokenization, Solana-based tools.
-- **Healthcare and civic tech**: an emergency medical and ride-hailing platform.
-
-## 🌟 Public work you can open
-
-| Project | What it is |
-| --- | --- |
-| [human-tech-product](https://github.com/YxshR/human-tech-product) | India-first multi-tenant HRMS and payroll SaaS: NestJS, PostgreSQL, TypeScript monorepo, about 230 API integration tests and CI |
-| [prebox](https://github.com/YxshR/prebox) | Bulk email platform with multi-tier SaaS plans, user and admin frontends |
-| [previwer](https://github.com/YxshR/previwer) | Content evaluation platform where creators pay evaluators in Solana for human feedback |
-| [Summarizer](https://github.com/YxshR/Summarizer) | AI summariser SaaS for YouTube videos and web articles, with an admin panel |
-| [assignment-project](https://github.com/YxshR/assignment-project) | Credential issuance and verification microservices |
-| [admin-ecommerce-perfume-website1](https://github.com/YxshR/admin-ecommerce-perfume-website1) | Full e-commerce store with admin panel, email, cron jobs and cloud storage |
-
-## 💻 Tech stack
+<img src="assets/t-numbers.svg" width="100%" alt="02 The grind in numbers" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,go,rust,cpp,swift,kotlin,solidity,html,css,bash" /><br>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,nestjs,fastapi,prisma,mongodb,postgres,mysql,redis" /><br>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,firebase,docker,kubernetes,git,github,vercel,cloudflare" /><br>
-  <img src="https://skillicons.dev/icons?i=tailwind,figma,graphql,tensorflow,pytorch" />
+  <img src="assets/stats.svg" width="100%" alt="985 commits, 312 commits in 41 days, 105 repositories, 18 production-grade systems" />
+</p>
+<p align="center">
+  <img src="assets/activity.svg" width="100%" alt="Commits per month from Dec 2023 to Dec 2026, with 283 commits in the first 11 days of December 2026" />
 </p>
 
-## 🧪 Languages I have actually shipped in
+<br />
 
-Counted from the source files in my own repositories (public and private), not from a badge list.
+<img src="assets/t-build.svg" width="100%" alt="03 What I build" />
 
-| Language | Source files | Repos it appears in |
-| --- | --- | --- |
-| TypeScript | 10,800+ | 64 |
-| JavaScript | 1,600+ | 84 |
-| Python | 1,300+ | 16 |
-| HTML | 240+ | 26 |
-| SQL | 230+ | 27 |
-| CSS | 140+ | 64 |
-| Shell | 130+ | 24 |
-| Go | 47 | 1 |
-| Swift | 17 | 1 |
-| Solidity | 5 | 1 |
-| Kotlin | 4 | 1 |
-
-**Also:** Rust and C++, with a Rust project being added here soon (not counted in the table above).
-
-**Right now I am working in:** TypeScript (NestJS, Next.js, Prisma, PostgreSQL), Python (AI agents and trading systems), and Docker-based sandboxes for testing.
-
-## 🤝 Working with me
-
-- **Open to** → full-stack, AI and agent engineering roles, and product collaborations
-- **Currently learning** → RAG pipelines, agent reliability, Next.js + Prisma performance
-- **Fun fact** → football, anime and music keep me going between commits ⚽🎬🎵
-
----
-
-## 📊 GitHub Stats  
-
-<p align="center">  
-  <img src="https://github-readme-stats.vercel.app/api?username=YxshR&theme=radical&hide_border=false&include_all_commits=true&count_private=true" height="180em" />  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YxshR&theme=radical&hide_border=false&layout=compact" height="180em" />  
+<p align="center">
+  <img src="assets/domains.svg" width="100%" alt="Multi-tenant SaaS, AI agents and dev tools, trading systems, messaging and CRM, Web3, health and mobility" />
 </p>
 
----
+<br />
 
-## 🔢 Profile Views  
+<img src="assets/t-projects.svg" width="100%" alt="04 Open projects" />
 
-[![](https://visitcount.itsvg.in/api?id=YashGupta&icon=0&color=6)](https://visitcount.itsvg.in)  
+<p align="center">
+  <a href="https://github.com/YxshR/human-tech-product"><img src="assets/p-human-tech-product.svg" width="49%" alt="Convoy HRMS" /></a>
+  <a href="https://github.com/YxshR/prebox"><img src="assets/p-prebox.svg" width="49%" alt="PreBox" /></a>
+  <a href="https://github.com/YxshR/previwer"><img src="assets/p-previwer.svg" width="49%" alt="Previwer" /></a>
+  <a href="https://github.com/YxshR/Summarizer"><img src="assets/p-Summarizer.svg" width="49%" alt="Summarizer" /></a>
+  <a href="https://github.com/YxshR/assignment-project"><img src="assets/p-assignment-project.svg" width="49%" alt="Credential Service" /></a>
+  <a href="https://github.com/YxshR/admin-ecommerce-perfume-website1"><img src="assets/p-admin-ecommerce-perfume-website1.svg" width="49%" alt="Avito Scents" /></a>
+</p>
 
----
+<p align="center">
+  <b>Live demos</b> &nbsp;·&nbsp;
+  <a href="https://prebox-io.vercel.app/">PreBox</a> &nbsp;·&nbsp;
+  <a href="https://admin-ecommerce-perfume-website1.vercel.app/store-routes/store">Avito Scents</a> &nbsp;·&nbsp;
+  <a href="https://proservemoney-main.vercel.app/">ProserveMoney</a>
+</p>
 
-<!-- Built with ❤️ using GPRM ( https://gprm.itsvg.in ) -->
+<br />
+
+<img src="assets/t-stack.svg" width="100%" alt="05 Languages and stack" />
+
+<p align="center">
+  <img src="assets/languages.svg" width="100%" alt="TypeScript, JavaScript, Python, HTML, SQL, CSS, Shell, Go, Swift, Solidity, Kotlin; also Rust and C++" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,go,rust,cpp,solidity,swift,kotlin&perline=9" /><br /><br />
+  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,nextjs,react,fastapi,prisma,postgres,mongodb,redis&perline=9" /><br /><br />
+  <img src="https://skillicons.dev/icons?i=docker,aws,gcp,firebase,vercel,cloudflare,tailwind,git,linux&perline=9" />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="https://visitcount.itsvg.in/api?id=YashGupta&icon=0&color=6" alt="Profile views" />
+</p>
+
+<img src="assets/footer.svg" width="100%" alt="" />
