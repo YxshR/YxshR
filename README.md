@@ -2,15 +2,9 @@
   <tr>
     <td>
 
-# 💫 About Me  
+# Hi, I'm Yash 👋
 
-Hi, I'm **Yash** 👋 — a passionate **Full-Stack Developer** exploring the intersection of **AI/ML, Web3, and high-performance backend systems**.  
-
-- 👯 **Collaborating on** → Web3 DApps, innovative backend systems, and AI-driven applications 🚀  
-- 🤝 **Looking for help with** → Advanced LLM fine-tuning, embeddings, and agentic frameworks for scalable AI solutions  
-- 🌱 **Currently learning** → RAG pipelines, Next.js + Prisma optimizations, new programming languages 🖥️  
-- 💬 **Ask me about** → Backend dev, MERN stack, LLM-based apps, API integrations, and Web3 wallets/DApps  
-- ⚡ **Fun fact** → I love **football, anime, and music** 🎵⚽🎬 — they fuel my creativity when I code.  
+**Full-stack and AI engineer who ships constantly.** SaaS platforms, AI agents, trading systems and Web3, built end to end.
 
     </td>
     <td>
@@ -18,10 +12,6 @@ Hi, I'm **Yash** 👋 — a passionate **Full-Stack Developer** exploring the in
     </td>
   </tr>
 </table>
-
----
-
-## 🌐 Connect With Me  
 
 <p align="center">
   <a href="https://linkedin.com/in/yash-rd"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" /></a>
@@ -32,74 +22,79 @@ Hi, I'm **Yash** 👋 — a passionate **Full-Stack Developer** exploring the in
 
 ---
 
-## 💻 Tech Stack  
+## ⚡ By the numbers
 
-<p align="center">  
-  <img src="https://skillicons.dev/icons?i=cpp,go,ts,js,python,rust,solidity,html,css" /><br>  
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,nestjs,fastapi,prisma,mongodb,postgres,mysql,redis" /><br>  
-  <img src="https://skillicons.dev/icons?i=aws,gcp,firebase,docker,kubernetes,git,github,vercel,netlify,cloudflare" /><br>  
-  <img src="https://skillicons.dev/icons?i=tailwind,materialui,figma,blender,unity,graphql,opencv,tensorflow,pytorch" />  
-</p>  
+| | |
+| --- | --- |
+| **105** | repositories I created (39 public, 66 private) |
+| **~975** | commits across them |
+| **312** | commits between 1 Nov and 11 Dec 2026 alone |
+| **18** | production-style systems: multi-tenant SaaS, monorepos, AI agents |
 
-*(Full tech stack available in detailed badges below ⬇️)*  
+Most of my best work is in private repositories, so this page shows the shape of it rather than the code.
 
-# 🚀 My Best Projects
+## 🧱 What I build
 
-<div align="center">
+- **Multi-tenant SaaS and ERP-style platforms**: HR and payroll, school management, accounting for Indian CA firms. Role-based access, audit trails, English and Hindi interfaces.
+- **AI agents and developer tooling**: agent orchestration, reliability and evaluation tooling, an autonomous build-and-test platform, a local-first voice assistant.
+- **Messaging and real-time apps**: WhatsApp business automation and CRM, real-time chat, video rooms.
+- **Trading and markets**: paper-trading systems with scanners, risk rules and multi-agent decision gates for Indian and US markets.
+- **Web3**: multi-chain wallet, real-estate tokenization, Solana-based tools.
+- **Healthcare and civic tech**: an emergency medical and ride-hailing platform.
 
-<table>
-<tr>
-<td align="center" width="33%">
+## 🌟 Public work you can open
 
-### 💰 ProserveMoney
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+| Project | What it is |
+| --- | --- |
+| [human-tech-product](https://github.com/YxshR/human-tech-product) | India-first multi-tenant HRMS and payroll SaaS: NestJS, PostgreSQL, TypeScript monorepo, about 230 API integration tests and CI |
+| [prebox](https://github.com/YxshR/prebox) | Bulk email platform with multi-tier SaaS plans, user and admin frontends |
+| [previwer](https://github.com/YxshR/previwer) | Content evaluation platform where creators pay evaluators in Solana for human feedback |
+| [Summarizer](https://github.com/YxshR/Summarizer) | AI summariser SaaS for YouTube videos and web articles, with an admin panel |
+| [assignment-project](https://github.com/YxshR/assignment-project) | Credential issuance and verification microservices |
+| [admin-ecommerce-perfume-website1](https://github.com/YxshR/admin-ecommerce-perfume-website1) | Full e-commerce store with admin panel, email, cron jobs and cloud storage |
 
-**MERN Full-Stack Development**
+## 💻 Tech stack
 
-[![Demo](https://img.shields.io/badge/🚀_Demo-37a779?style=flat)](https://proservemoney-main.vercel.app/) [![Code](https://img.shields.io/badge/💻_Code-181717?style=flat)](https://github.com/YxshR/proservemoney)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,go,swift,kotlin,solidity,html,css,bash" /><br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,nestjs,fastapi,prisma,mongodb,postgres,mysql,redis" /><br>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,firebase,docker,kubernetes,git,github,vercel,cloudflare" /><br>
+  <img src="https://skillicons.dev/icons?i=tailwind,figma,graphql,tensorflow,pytorch" />
+</p>
 
-</td>
-<td align="center" width="33%">
+## 🧪 Languages I have actually shipped in
 
-### 🖥️ PreBox
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+Counted from the source files in my own repositories (public and private), not from a badge list.
 
-**Backend / MERN Full-Stack**
+| Language | Source files | Repos it appears in |
+| --- | --- | --- |
+| TypeScript | 10,800+ | 64 |
+| JavaScript | 1,600+ | 84 |
+| Python | 1,300+ | 16 |
+| HTML | 240+ | 26 |
+| SQL | 230+ | 27 |
+| CSS | 140+ | 64 |
+| Shell | 130+ | 24 |
+| Go | 47 | 1 |
+| Swift | 17 | 1 |
+| Solidity | 5 | 1 |
+| Kotlin | 4 | 1 |
 
-[![Demo](https://img.shields.io/badge/🚀_Demo-37a779?style=flat)](https://prebox-io.vercel.app/) [![Code](https://img.shields.io/badge/💻_Code-181717?style=flat)](https://github.com/YxshR/perbox)
+**Right now I am working in:** TypeScript (NestJS, Next.js, Prisma, PostgreSQL), Python (AI agents and trading systems), and Docker-based sandboxes for testing.
 
-</td>
-<td align="center" width="33%">
+## 🤝 Working with me
 
-### 🛍️ E-commerce Perfume
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+- **Open to** → full-stack, AI and agent engineering roles, and product collaborations
+- **Currently learning** → RAG pipelines, agent reliability, Next.js + Prisma performance
+- **Fun fact** → football, anime and music keep me going between commits ⚽🎬🎵
 
-**MERN Full-Stack Development**
-
-[![Demo](https://img.shields.io/badge/🚀_Demo-37a779?style=flat)](https://admin-ecommerce-perfume-website1.vercel.app/store-routes/store) [![Code](https://img.shields.io/badge/💻_Code-181717?style=flat)](https://github.com/YxshR/admin-ecommerce-perfume-website)
-
-</td>
-</tr>
-</table>
-
-</div>
-
-
+---
 
 ## 📊 GitHub Stats  
 
 <p align="center">  
-  <img src="https://github-readme-stats.vercel.app/api?username=Yash-Gupta&theme=radical&hide_border=false&include_all_commits=true&count_private=true" height="180em" />  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yash-Gupta&theme=radical&hide_border=false&layout=compact" height="180em" />  
+  <img src="https://github-readme-stats.vercel.app/api?username=YxshR&theme=radical&hide_border=false&include_all_commits=true&count_private=true" height="180em" />  
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YxshR&theme=radical&hide_border=false&layout=compact" height="180em" />  
 </p>
 
 ---
